@@ -1,4 +1,4 @@
-# TradeFlags MCP
+# TradeFlags
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,129 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-TradeFlags MCP is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://tradeflags.com/
+TradeFlags is a quantitative data infrastructure service operated by AINFER Limited, a company incorporated in Hong Kong. It publishes machine-computed market indicators for Hong Kong and US equities, including breadth signals (Arms Index/TRIN, McClellan, HiLo), volatility surfaces, option skew, regime and sentiment models and time-series forecasts, and exposes them as self-describing MCP data packages so AI and data agents can discover and consume each series programmatically, with a free tier and paid plans.
+
+**Areas:** Company · Market Data · Financial Data · MCP · Volatility · Technical Indicators · Equities · Hong Kong · AI Agents
+
+## TradeFlags on APIs.io
+
+Everything profiled for TradeFlags is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tradeflags-com/](https://apis.io/providers/tradeflags-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [TradeFlags REST API](https://apis.io/apis/tradeflags-com/tradeflags-rest-api/) — REST interface to the TradeFlags tool catalogue of machine-computed Hong Kong and US equity indicators (breadth, volatility surfaces, option skew, regime,…
+- [TradeFlags MCP Server](https://apis.io/apis/tradeflags-com/tradeflags-mcp-server/) — Remote streamable-HTTP MCP server (protocol 2025-06-18) at https://api.tradeflags.com/mcp exposing the same TradeFlags data tools to AI agents; requests…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [TradeFlags Authentication](https://apis.io/security/tradeflags-com/tradeflags-com-authentication/)
+- [TradeFlags Domain Security](https://apis.io/security/tradeflags-com/tradeflags-com-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [TradeFlags Scopes](https://apis.io/scopes/tradeflags-com/tradeflags-com-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [TradeFlags Plans Pricing](https://apis.io/plans/tradeflags-com/tradeflags-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [TradeFlags Rate Limits](https://apis.io/rate-limits/tradeflags-com/tradeflags-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://tradeflags.com/)
+- [Documentation](https://tradeflags.com/docs/)
+- [Getting started](https://tradeflags.com/docs/quickstart.php)
+- [Pricing](https://tradeflags.com/pricing.php)
+- [Support](https://tradeflags.com/contact.php)
+- [Changelog](https://tradeflags.com/docs/changelog.php)
+- [Blog](https://tradeflags.com/research.php)
+- [Trust centre](https://tradeflags.com/trust.php)
+- [Terms of service](https://tradeflags.com/terms.php)
+- [Privacy policy](https://tradeflags.com/privacy.php)
+- [GitHub](https://github.com/a3igner/tradeflags-mcp-docs)
+
+## API Evangelist rating
+
+**Kin Score 39.9** — developing · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 0.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 44.8 |
+| Developer ergonomics | 46.5 |
+| Access clarity | 65.5 |
+
+**Agent readiness 26.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 37.2** — Securities & Market Data
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tradeflags-com/](https://apis.io/providers/tradeflags-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for TradeFlags: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tradeflags-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
